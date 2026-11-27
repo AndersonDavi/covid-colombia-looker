@@ -39,7 +39,7 @@ Preguntas:
 4. ¿Hombres o mujeres? Hombres 3,24 %, mujeres 1,87 %.
 5. ¿Dónde fue más mortal? Norte de Santander, 4,6 %.
 
-Historias:
+Insights:
 1. La edad: 1 de cada 4 mayores de 80 que se contagió murió.
 2. El tiempo: la letalidad pasó de 6,2 % (abril 2020) a 1,9 % (agosto 2021).
 3. El territorio: Norte de Santander tuvo más del doble de letalidad que Bogotá.
