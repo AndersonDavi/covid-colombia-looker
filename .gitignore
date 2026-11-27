@@ -1,0 +1,6 @@
+# Datos crudos del INS (~1 GB): se descargan de datos.gov.co
+*.duckdb
+datos_normalizados_db.csv
+2021-12-31*.csv
+parte_*.csv
+__pycache__/
